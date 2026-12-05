@@ -1,5 +1,4 @@
 # Student-Event-Management-Tracker
-# Student-Event-Management-System
 University of Technology Jamaica  
 Faculty of Engineering and Computing  
 CNS1001: Contemporary Programming
